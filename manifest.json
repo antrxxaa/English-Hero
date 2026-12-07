@@ -1,0 +1,52 @@
+{
+  "name": "English Hero Academy — Belajar Bahasa Inggris Anak & Remaja",
+  "short_name": "English Hero",
+  "description": "Aplikasi belajar Bahasa Inggris multilevel (SD, SMP, SMA / Pre-A1 hingga B2) interaktif, cerah, penuh animasi, dilengkapi kuis, flashcard, latihan speaking & simulasi ujian.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f0f9ff",
+  "theme_color": "#0ea5e9",
+  "lang": "id",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "kids",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2338bdf8%22/%3E%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23818cf8%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f472b6%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22400%22%20cy%3D%22112%22%20r%3D%2246%22%20fill%3D%22%23fde047%22%20opacity%3D%220.95%22/%3E%3Ctext%20x%3D%22256%22%20y%3D%22290%22%20font-size%3D%22210%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-weight%3D%22900%22%20fill%3D%22%23ffffff%22%3EEN%3C/text%3E%3Ctext%20x%3D%22256%22%20y%3D%22405%22%20font-size%3D%2274%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-weight%3D%22800%22%20fill%3D%22%23fef08a%22%3EHERO%21%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2338bdf8%22/%3E%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23818cf8%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f472b6%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22400%22%20cy%3D%22112%22%20r%3D%2246%22%20fill%3D%22%23fde047%22%20opacity%3D%220.95%22/%3E%3Ctext%20x%3D%22256%22%20y%3D%22290%22%20font-size%3D%22210%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-weight%3D%22900%22%20fill%3D%22%23ffffff%22%3EEN%3C/text%3E%3Ctext%20x%3D%22256%22%20y%3D%22405%22%20font-size%3D%2274%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-weight%3D%22800%22%20fill%3D%22%23fef08a%22%3EHERO%21%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Misi Harian",
+      "short_name": "Beranda",
+      "description": "Buka misi belajar Bahasa Inggris hari ini",
+      "url": "./index.html#front"
+    },
+    {
+      "name": "Simulasi Ujian",
+      "short_name": "Ujian",
+      "description": "Mulai simulasi ujian 4 skill Bahasa Inggris",
+      "url": "./index.html#exam"
+    },
+    {
+      "name": "Flashcard Kosakata",
+      "short_name": "Kosakata",
+      "description": "Latihan kartu kosakata Bahasa Inggris interaktif",
+      "url": "./index.html#vocab"
+    }
+  ]
+}
